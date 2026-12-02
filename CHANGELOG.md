@@ -1,16 +1,29 @@
-# Changelog
+# Istoricul Modificărilor (`CHANGELOG.md`)
 
-All notable changes to **Prezenta_facultate (Attendly)** are documented in this file.
+Toate modificările importante ale proiectului **Aplicație de Prezență (Attendly)** sunt documentate în acest fișier.
+
+---
+
+## [1.2.0] — 2026-12-02
+
+### Adăugat și actualizat
+- **Publicare ca `Gheorghe-dev/aplicatie_de_prezenta`:** Metadatele din `package.json`, badge-urile CI și referințele repository-ului au fost aliniate la noul repository public.
+- **Suită completă de documentație profesională în limba română:**
+  - `README.md` restructurat cu badge-uri, cuprins, tabel comparativ, diagrame ASCII, ghid rapid, model de securitate și comenzi NPM.
+  - `USER_GUIDE.md` — Ghid complet de utilizare zilnică pentru gazdă și participanți.
+  - `DOCS.md` — Documentație tehnică completă: diagrame de flux, schemă SQLite/Prisma, referință API REST/SSE/Export, detalii OOXML `FeaturePropertyBag` și descrierea testelor.
+  - `TUTORIAL.md`, `SECURITY.md`, `CONTRIBUTING.md`, `CHANGELOG.md` și șabloanele `.github/` actualizate integral în limba română.
+
+---
 
 ## [1.1.3] — 2026-11-30
 
-### Added
-- **Simplified QR Name Check-In**: Participants scan the QR code and enter only their name (`/attend/[token]`) with instant confirmation and duplicate detection.
-- **Live Excel-Style Host Sheet (`/`)**: Real-time SSE updates (with conditional fallback polling), inline name editing, search filtering, manual add, row deletion, single-row checkboxes, and **Toggle All** checkboxes.
-- **Native Excel (`.xlsx`) Export**:
-  - Single-sheet export (`GET /api/sheets/[id]/export`) and multi-sheet workbook export (`GET /api/sheets/export`).
-  - Injects Excel 365 OpenXML `FeaturePropertyBag` + `xfComplement` checkbox metadata while preserving zebra row shading and boolean `TRUE`/`FALSE` values.
-- **Fullscreen QR Projection Modal**: High-contrast projector view with live count and latest check-ins.
-- **Public Tunnel Security Boundary**: `src/middleware.ts` and `src/lib/request-guard.ts` isolate host APIs and `/` from public Cloudflare tunnel visitors, plus loopback-only `POST /api/tunnel`.
-- **Smart Port & Binary Launcher**: `scripts/start-internet.js` detects busy ports (`3000..3025`), validates `cloudflared`, and creates desktop shortcuts via `scripts/create-shortcuts.js`.
-- **Full Documentation**: `README.md`, `TUTORIAL.md`, `ATTENDLY_DOCUMENTATION.md`, and `ATTENDLY_DOCUMENTATION.pdf`.
+### Adăugat
+- **Check-in simplificat prin cod QR (`/attend/[token]`):** Participanții scanează codul QR și introduc doar numele, cu confirmare imediată și detecție atomică a duplicatelor.
+- **Tabel live stil Excel pe gazdă (`/`):** Sincronizare în timp real prin SSE (`/api/sheets/[id]/stream`, cu fallback automat pe HTTP polling), editare inline, filtrare, adăugare manuală, ștergere rânduri, bife individuale și **Toggle All**.
+- **Export nativ Excel (`.xlsx`):**
+  - Export pentru o foaie (`GET /api/sheets/[id]/export`) și export multi-foaie (`GET /api/sheets/export`).
+  - Injectare OpenXML Excel 365 `FeaturePropertyBag` + `xfComplement` cu păstrarea culorilor alternate pe rânduri și a valorilor booleene `TRUE`/`FALSE`.
+- **Mod proiecție Fullscreen (`QRProjectionModal`):** Vizualizare de contrast înalt cu contor live și ultimele 5 înregistrări.
+- **Izolare securizată a tunelului public:** `src/middleware.ts` și `src/lib/request-guard.ts` protejează API-urile gazdei și ruta `/` împotriva accesului prin Cloudflare Tunnel, iar `POST /api/tunnel` acceptă doar cereri loopback.
+- **Lansator inteligent de port și binar:** `scripts/start-internet.js` detectează porturile libere (`3000..3025`), validează `cloudflared` și creează scurtături Windows prin `scripts/create-shortcuts.js`.

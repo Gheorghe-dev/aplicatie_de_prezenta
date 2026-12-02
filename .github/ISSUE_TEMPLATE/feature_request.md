@@ -1,12 +1,12 @@
 ---
-name: Feature Request
-about: Suggest an improvement or new capability
+name: Propunere de Funcționalitate
+about: Sugerează o îmbunătățire sau o funcționalitate nouă
 title: "[Feature] "
 labels: enhancement
 ---
 
-## Summary
-Describe the improvement you would like to see.
+## Rezumat
+Descrie funcționalitatea sau îmbunătățirea propusă.
 
-## Use Case
-Explain how this helps hosts or participants during attendance check-in or Excel export.
+## Caz de utilizare
+Explică modul în care aceasta ajută gazda sau participanții la check-in ori la exportul Excel.

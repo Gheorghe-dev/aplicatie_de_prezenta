@@ -1,8 +1,8 @@
-## Summary
-Describe the changes in this pull request.
+## Rezumat
+Descrie modificările incluse în acest Pull Request.
 
-## Checklist
-- [ ] `npm test` passes
-- [ ] `npm run lint` passes with zero warnings/errors
-- [ ] `npm run build` completes cleanly
-- [ ] No local `.env`, `prisma/dev.db`, or tunnel binaries committed
+## Listă de verificare
+- [ ] `npm test` trece complet
+- [ ] `npm run lint` trece fără avertismente sau erori
+- [ ] `npm run build` se finalizează cu succes
+- [ ] Nu sunt incluse fișiere locale (`.env`, `prisma/dev.db`, binare de tunel, `*.lnk`)

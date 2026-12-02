@@ -1,29 +1,35 @@
-# Contributing to Prezenta_facultate
+# Ghid de Contribuție (`CONTRIBUTING.md`)
 
-Thank you for contributing! We welcome bug reports, documentation improvements, and pull requests.
+Vă mulțumim pentru interes! Contribuțiile — raportări de bug-uri, îmbunătățiri ale documentației sau Pull Request-uri — sunt binevenite.
 
-## Development Workflow
+---
 
-1. **Fork & Clone** the repository:
+## Fluxul de dezvoltare
+
+1. **Fork & Clonează repository-ul:**
    ```bash
-   git clone https://github.com/<your-username>/Prezenta_facultate.git
-   cd Prezenta_facultate
+   git clone https://github.com/<utilizatorul-tau>/aplicatie_de_prezenta.git
+   cd aplicatie_de_prezenta
    npm install
    cp .env.example .env
    cp prisma/template.db prisma/dev.db
    ```
-2. **Create a branch** for your change:
+
+2. **Creează un branch dedicat:**
    ```bash
-   git checkout -b feat/your-feature-name
+   git checkout -b feat/numele-functionalitatii
    ```
-3. **Make your changes** following the project's TypeScript strictness and clean architecture:
-   - Keep attendee check-in (`/attend/[token]`) minimal and frictionless.
-   - Preserve public tunnel isolation in `src/middleware.ts`, `src/lib/request-guard.ts`, and `src/app/page.tsx`.
-   - Maintain `.xlsx` checkbox compatibility (`FeaturePropertyBag` + `xfComplement`) in `src/lib/excel.ts`.
-4. **Verify before opening a PR**:
+
+3. **Respectă convențiile și invarianții de arhitectură:**
+   - Păstrează formularul mobil `/attend/[token]` minimalist și fără fricțiune (doar nume).
+   - Păstrează izolarea tunelului public în `src/middleware.ts`, `src/lib/request-guard.ts` și `src/app/page.tsx`.
+   - Menține compatibilitatea bifelor native `.xlsx` (`FeaturePropertyBag` + `xfComplement`) și protecția anti-formule în `src/lib/excel.ts`.
+
+4. **Verifică local înainte de a deschide un Pull Request:**
    ```bash
    npm test
    npm run lint
    npm run build
    ```
-5. **Never commit** `.env`, `prisma/*.db` (except `prisma/template.db`), `bin/cloudflared*`, `.next/`, or `node_modules/`.
+
+5. **Nu include în commit** fișiere locale sau generate: `.env`, `prisma/*.db` (cu excepția `prisma/template.db`), `bin/cloudflared*`, `.tunnel_url`, `*.lnk`, `.next/` sau `node_modules/`.

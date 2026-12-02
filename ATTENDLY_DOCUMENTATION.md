@@ -36,13 +36,13 @@ People scan the displayed QR code with any phone camera, type **only their name*
 
 ### 2.1 Installing & Starting the Application
 
-**Repository**: [https://github.com/Gheorghe-dev/Prezenta_facultate](https://github.com/Gheorghe-dev/Prezenta_facultate)
+**Repository**: [https://github.com/Gheorghe-dev/aplicatie_de_prezenta](https://github.com/Gheorghe-dev/aplicatie_de_prezenta)
 
 #### First-Time Installation from GitHub
 
 ```bash
-git clone https://github.com/Gheorghe-dev/Prezenta_facultate.git
-cd Prezenta_facultate
+git clone https://github.com/Gheorghe-dev/aplicatie_de_prezenta.git
+cd aplicatie_de_prezenta
 npm install
 cp .env.example .env
 cp prisma/template.db prisma/dev.db
